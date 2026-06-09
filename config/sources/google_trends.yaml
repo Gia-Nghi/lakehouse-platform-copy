@@ -1,0 +1,18 @@
+source: google_trends
+
+geo: VN
+target_region: "Vietnam"
+
+initial_months_back: 12
+initial_window_days: 30
+
+daily_lookback_days: 7
+daily_window_days: 30
+
+keyword_groups:
+  hcm_real_estate:
+    - "bất động sản"
+    - "mua nhà"
+    - "căn hộ"
+    - "chung cư"
+    - "đất nền"
